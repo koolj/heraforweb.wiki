@@ -26,11 +26,11 @@ Welcome to the heraforweb wiki!
 
 ### Add text to textbox
 * `sel_XPATHsendkey | <html_xpath> |<value_to_send>|sel_IDsendkey | <html_id> |<value_to_send>|`
-*`sel_NAMEsendkey`
-*`sel_CSSsendkey`
+* `sel_NAMEsendkey`
+* `sel_CSSsendkey`
 
 ##Ram dom:
-*`sel_XPATHsendkey_ran | <html_xpath> |<value_to_send>|(random value)_ <value_to_send>`
+* `sel_XPATHsendkey_ran | <html_xpath> |<value_to_send>|(random value)_ <value_to_send>`
 * `sel_NAMEsendkey_ran`
 * `sel_IDsendkey_ran`
 * `sel_CSSsendkey_ran`
