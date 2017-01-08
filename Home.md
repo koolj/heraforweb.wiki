@@ -29,7 +29,7 @@ Welcome to the heraforweb wiki!
 * `sel_NAMEsendkey`
 * `sel_CSSsendkey`
 
-##Ram dom:
+##Ramdom:
 * `sel_XPATHsendkey_ran | <html_xpath> |<value_to_send>|(random value)_ <value_to_send>`
 * `sel_NAMEsendkey_ran`
 * `sel_IDsendkey_ran`
@@ -40,7 +40,7 @@ Welcome to the heraforweb wiki!
 
 
 ### Get value from combobox, checkbox, option:
-* `sel_CSVcomboboxbynamevalue | < html_name> | <data_EXCELfile_name> $ <column_number>|
+* `sel_CSVcomboboxbynamevalue | < html_name> | <data_EXCELfile_name> <column_number>|
 * `sel_comboboxbycsstext  | < html_css> | <value>|
 * `sel_comboboxbyxpathtext | < html_xpath> | <value>|
 * `sel_comboboxbynamevalue | < html_name> | <value>|
