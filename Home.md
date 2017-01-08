@@ -47,7 +47,7 @@ Welcome to the heraforweb wiki!
 
 
 ### Compare text
-* `sel_XPATHtextvalidate |<html_xpath>| <value_to_validate>|
+* `sel_XPATHtextvalidate |<html_xpath>| <value_to_validate>|`
 * `sel_IDtextvalidate | <html_id> |<value_to_validate>|`
 * `sel_CSVtextvalidateCSS | < html_css> | <data_EXCELfile_name>$<column_number>, |`
 * `sel_NAMEtextvalidate`
