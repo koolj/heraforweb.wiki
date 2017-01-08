@@ -3,11 +3,10 @@ Welcome to the heraforweb wiki!
 ## Keyword reference:
 
 ### Just sleep
-* sel_sleep | <milisecond> |
-* Store the variable to apply the loop for…endfor
-* store | <variable_name> | <value_to_store> |
-* for | <var_first_step> | <var_step> |  <var_total_step> |
-* endfor
+* `sel_sleep | <milisecond> |`
+> Store the variable to apply the loop for…endfor
+* `store | <variable_name> | <value_to_store> |`
+* `for | <var_first_step> | <var_step> |  <var_total_step> | endfor`
 
 To click:sel_XPATHclick | <html_xpath> |
 sel_IDclick | <html_id> |sel_MENUclick | <submenu_name> |<menu_item_name> |
