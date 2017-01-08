@@ -40,7 +40,7 @@ Welcome to the heraforweb wiki!
 
 
 ### Get value from combobox, checkbox, option:
-* `sel_CSVcomboboxbynamevalue | < html_name> | <data_EXCELfile_name>$<column_number>|
+* `sel_CSVcomboboxbynamevalue | < html_name> | <data_EXCELfile_name> $ <column_number>|
 * `sel_comboboxbycsstext  | < html_css> | <value>|
 * `sel_comboboxbyxpathtext | < html_xpath> | <value>|
 * `sel_comboboxbynamevalue | < html_name> | <value>|
